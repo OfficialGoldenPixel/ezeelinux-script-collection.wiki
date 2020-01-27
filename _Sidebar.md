@@ -1,0 +1,1 @@
+This is a fork from [EzeeLinux/ezeelinux-script-collection](https://github.com/EzeeLinux/ezeelinux-script-collection), check it out!
